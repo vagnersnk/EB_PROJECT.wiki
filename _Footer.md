@@ -1,0 +1,1 @@
+Direitos reservados © Vagner Cavalcante da Silva 2025
